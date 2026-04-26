@@ -32,4 +32,3 @@ Current stable release: `v1.8.0`.
 - [[Release and Distribution]]
 - [[Licensing and Commercial Use]]
 - [[Roadmap]]
-
